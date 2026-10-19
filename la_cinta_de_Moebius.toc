@@ -24,4 +24,4 @@
 \contentsline {chapter}{\numberline {23}La apelación}{126}{}%
 \contentsline {chapter}{\numberline {24}Martín, hombre libre}{133}{}%
 \contentsline {chapter}{\numberline {25}Nuevo encuentro}{139}{}%
-\contentsline {chapter}{\numberline {26}El desayuno}{145}{}%
+\contentsline {chapter}{\numberline {26}Desayuno de local}{145}{}%
