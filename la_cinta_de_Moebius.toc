@@ -28,3 +28,4 @@
 \contentsline {chapter}{\numberline {27}La morgue}{140}{}%
 \contentsline {chapter}{\numberline {28}El sereno}{149}{}%
 \contentsline {chapter}{\numberline {29}La llamada}{153}{}%
+\contentsline {chapter}{\numberline {30}La mujer}{160}{}%
