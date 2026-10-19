@@ -26,3 +26,4 @@
 \contentsline {chapter}{\numberline {25}Nuevo encuentro}{139}{}%
 \contentsline {chapter}{\numberline {26}Desayuno de local}{145}{}%
 \contentsline {chapter}{\numberline {27}La morgue}{149}{}%
+\contentsline {chapter}{\numberline {28}La llamada}{154}{}%
