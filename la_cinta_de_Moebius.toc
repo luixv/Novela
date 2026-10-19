@@ -25,5 +25,5 @@
 \contentsline {chapter}{\numberline {24}Martín, hombre libre}{123}{}%
 \contentsline {chapter}{\numberline {25}Nuevo encuentro}{129}{}%
 \contentsline {chapter}{\numberline {26}Desayuno de local}{135}{}%
-\contentsline {chapter}{\numberline {27}La morgue}{139}{}%
-\contentsline {chapter}{\numberline {28}La llamada}{144}{}%
+\contentsline {chapter}{\numberline {27}La morgue}{140}{}%
+\contentsline {chapter}{\numberline {28}La llamada}{149}{}%
