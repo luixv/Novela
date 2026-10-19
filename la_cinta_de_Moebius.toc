@@ -17,13 +17,13 @@
 \contentsline {chapter}{\numberline {16}La vuelta}{80}{}%
 \contentsline {chapter}{\numberline {17}El silencio}{86}{}%
 \contentsline {chapter}{\numberline {18}La vuelta de Ayelén}{91}{}%
-\contentsline {chapter}{\numberline {19}El reencuentro}{98}{}%
-\contentsline {chapter}{\numberline {20}Noticiero}{105}{}%
-\contentsline {chapter}{\numberline {21}El fiscal}{113}{}%
-\contentsline {chapter}{\numberline {22}La fotografía}{120}{}%
-\contentsline {chapter}{\numberline {23}La apelación}{123}{}%
-\contentsline {chapter}{\numberline {24}Martín, hombre libre}{130}{}%
-\contentsline {chapter}{\numberline {25}Nuevo encuentro}{136}{}%
-\contentsline {chapter}{\numberline {26}Desayuno de local}{142}{}%
-\contentsline {chapter}{\numberline {27}La morgue}{146}{}%
-\contentsline {chapter}{\numberline {28}La llamada}{151}{}%
+\contentsline {chapter}{\numberline {19}El reencuentro}{97}{}%
+\contentsline {chapter}{\numberline {20}Noticiero}{103}{}%
+\contentsline {chapter}{\numberline {21}El fiscal}{111}{}%
+\contentsline {chapter}{\numberline {22}La fotografía}{118}{}%
+\contentsline {chapter}{\numberline {23}La apelación}{121}{}%
+\contentsline {chapter}{\numberline {24}Martín, hombre libre}{128}{}%
+\contentsline {chapter}{\numberline {25}Nuevo encuentro}{134}{}%
+\contentsline {chapter}{\numberline {26}Desayuno de local}{140}{}%
+\contentsline {chapter}{\numberline {27}La morgue}{144}{}%
+\contentsline {chapter}{\numberline {28}La llamada}{149}{}%
