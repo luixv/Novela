@@ -30,3 +30,4 @@
 \contentsline {chapter}{\numberline {29}La llamada}{153}{}%
 \contentsline {chapter}{\numberline {30}La mujer}{160}{}%
 \contentsline {chapter}{\numberline {31}La cita}{165}{}%
+\contentsline {chapter}{\numberline {32}El cadáver}{171}{}%
