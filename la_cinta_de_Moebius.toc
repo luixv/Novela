@@ -42,5 +42,5 @@
 \contentsline {chapter}{\numberline {41}La testigo}{225}{}%
 \contentsline {chapter}{\numberline {42}Las Repreguntas de Ferreyra}{233}{}%
 \contentsline {chapter}{\numberline {43}El Físico Recuerda}{234}{}%
-\contentsline {chapter}{\numberline {44}El Físico Recuerda}{235}{}%
-\contentsline {chapter}{\numberline {45}El Físico Recuerda}{236}{}%
+\contentsline {chapter}{\numberline {44}La Coartada Se Derrumba}{235}{}%
+\contentsline {chapter}{\numberline {45}La falla del plan}{236}{}%
