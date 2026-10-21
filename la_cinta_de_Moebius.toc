@@ -41,7 +41,8 @@
 \contentsline {chapter}{\numberline {40}La coincidencia}{218}{}%
 \contentsline {chapter}{\numberline {41}La testigo}{225}{}%
 \contentsline {chapter}{\numberline {42}El recorrido}{232}{}%
-\contentsline {chapter}{\numberline {43}Las repreguntas de Ferreyra}{238}{}%
-\contentsline {chapter}{\numberline {44}El físico recuerda}{239}{}%
-\contentsline {chapter}{\numberline {45}La coartada se derrumba}{240}{}%
+\contentsline {chapter}{\numberline {43}De ida y de vuelta}{238}{}%
+\contentsline {chapter}{\numberline {44}La coartada se derrumba}{239}{}%
+\contentsline {chapter}{\numberline {45}Ledesma}{240}{}%
 \contentsline {chapter}{\numberline {46}La falla del plan}{241}{}%
+\contentsline {chapter}{\numberline {47}Final}{242}{}%
