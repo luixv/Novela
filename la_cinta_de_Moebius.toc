@@ -36,6 +36,6 @@
 \contentsline {chapter}{\numberline {35}Solo un café}{183}{}%
 \contentsline {chapter}{\numberline {36}La condición}{188}{}%
 \contentsline {chapter}{\numberline {37}La segunda vez}{194}{}%
-\contentsline {chapter}{\numberline {38}Las marcas}{203}{}%
-\contentsline {chapter}{\numberline {39}Las leyes de la física}{207}{}%
-\contentsline {chapter}{\numberline {40}La coincidencia}{215}{}%
+\contentsline {chapter}{\numberline {38}Las marcas}{206}{}%
+\contentsline {chapter}{\numberline {39}Las leyes de la física}{210}{}%
+\contentsline {chapter}{\numberline {40}La coincidencia}{218}{}%
