@@ -1,7 +1,7 @@
 % Textos editables de la tapa
 \newcommand{\TituloTapa}{UNA FORMA DE\\[0.22em]JUSTICIA}
 \newcommand{\SubtituloTapa}{LA CINTA DE MÖBIUS}
-\newcommand{\AutorTapa}{L U I S \quad M A N D E L}
+\newcommand{\AutorTapa}{L U I S\hspace{0.7em}M A N D E L}
 
 \begin{titlepage}
 \thispagestyle{empty}
@@ -25,9 +25,9 @@
     };
 
   \node[anchor=south,align=center]
-    at ([yshift=2.8cm]current page.south) {%
-      \sffamily\mdseries\fontsize{27}{31}\selectfont
-      \makebox[0.58\paperwidth][s]{\AutorTapa}
+    at ([yshift=3.1cm]current page.south) {%
+      \sffamily\bfseries\fontsize{36}{40}\selectfont
+      \makebox[0.51\paperwidth][s]{\AutorTapa}
     };
 \end{tikzpicture}
 
