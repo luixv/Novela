@@ -1,11 +1,34 @@
+% Textos editables de la tapa
+\newcommand{\TituloTapa}{UNA FORMA DE\\LA JUSTICIA}
+\newcommand{\SubtituloTapa}{LA CINTA DE \MakeUppercase{\Moebius}}
+\newcommand{\AutorTapa}{LUIS MANDEL}
+
 \begin{titlepage}
 \thispagestyle{empty}
 
-\AddToShipoutPictureFG*{%
+\AddToShipoutPictureBG*{%
   \AtPageLowerLeft{%
-    \includegraphics[width=\paperwidth,height=\paperheight]{tapa_moebius_nueva_v2.png}%
+    \includegraphics[width=\paperwidth,height=\paperheight]{tapa_fondo_moebius.png}%
   }%
 }
 
-\null
+\begin{center}
+\vspace*{0.085\paperheight}
+
+{\sffamily\bfseries\fontsize{36}{40}\selectfont
+\TituloTapa\par}
+
+\vspace{1.2em}
+
+{\sffamily\fontsize{16}{20}\selectfont
+\SubtituloTapa\par}
+
+\vfill
+
+{\sffamily\fontsize{22}{26}\selectfont
+\AutorTapa\par}
+
+\vspace*{0.065\paperheight}
+\end{center}
+
 \end{titlepage}
