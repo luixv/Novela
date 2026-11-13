@@ -1,23 +1,28 @@
 \begin{titlepage}
 \thispagestyle{empty}
 
-\AddToShipoutPictureBG*{%
+\AddToShipoutPictureFG*{%
   \AtPageLowerLeft{%
     \includegraphics[width=\paperwidth,height=\paperheight]{tapa_moebius.jpg}%
   }%
+  \AtPageUpperLeft{%
+    \raisebox{-1.35cm}[0pt][0pt]{%
+      \makebox[\paperwidth][c]{%
+        \begin{minipage}[t]{0.8\paperwidth}
+        \centering
+        {\Huge\sffamily\bfseries LA CINTA\par}
+        \vspace{0.2em}
+        {\Huge\sffamily\bfseries DE MOEBIUS\par}
+        \end{minipage}%
+      }%
+    }%
+  }%
+  \AtPageLowerLeft{%
+    \raisebox{1.35cm}[0pt][0pt]{%
+      \makebox[\paperwidth][c]{\Large\sffamily LUIS MANDEL}%
+    }%
+  }%
 }
 
-\begin{center}
-\vspace*{1.35cm}
-
-{\fontsize{34}{40}\selectfont\bfseries\scshape
-La cinta\\[0.15em]
-de \Moebius\par}
-
-\vfill
-
-{\Large\scshape Luis Mandel\par}
-
-\vspace*{1.35cm}
-\end{center}
+\null
 \end{titlepage}

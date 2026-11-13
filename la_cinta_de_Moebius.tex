@@ -3,6 +3,7 @@
 \usepackage[spanish]{babel}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
+\usepackage{lmodern}
 \usepackage{setspace}
 \usepackage{comment, todonotes}
 \usepackage[spanish]{datetime2}
@@ -37,7 +38,7 @@
 \begin{document}
 \onehalfspacing
 
-\include{tapa} % Tapa exterior
+\input{tapa} % Tapa exterior
 
 \frontmatter
 
@@ -130,12 +131,10 @@ Franz Kafka, \emph{Aforismos de Zürau}
 \include{capitulo47} % La otra verdad
 \include{capitulo48} % El otro lado, el mismo lado
 
-
 \backmatter
 
 \input{agradecimientos}
 
-\include{contratapa} 
-
+\include{contratapa}
 
 \end{document}
