@@ -14,12 +14,16 @@
 \begin{tikzpicture}[remember picture,overlay]
   \node[anchor=north,align=center,text width=0.92\paperwidth]
     at ([yshift=-2.3cm]current page.north) {%
-      \sffamily\bfseries\fontsize{58}{66}\selectfont\TituloTapa
+      \sffamily\bfseries\fontsize{58}{66}\selectfont
+      \spaceskip=0.5em plus 0.06em minus 0.03em\relax
+      \TituloTapa
     };
 
   \node[anchor=north,align=center]
     at ([yshift=-8cm]current page.north) {%
-      \sffamily\fontsize{23}{32}\selectfont\SubtituloTapa
+      \sffamily\fontsize{23}{32}\selectfont
+      \spaceskip=0.5em plus 0.06em minus 0.03em\relax
+      \SubtituloTapa
     };
 
   \node[anchor=south,align=center]
