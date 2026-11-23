@@ -1,3 +1,4 @@
 wrap = true
 wraplen = 100
+wrapmin = 100
 wrap-chars = [" "]

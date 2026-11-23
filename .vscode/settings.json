@@ -1,9 +1,15 @@
 {
   "files.trimTrailingWhitespace": true,
   "editor.rulers": [100],
+  "[latex]": {
+    "editor.defaultFormatter": "James-Yu.latex-workshop",
+    "editor.formatOnSave": true
+  },
   "latex-workshop.formatting.latex": "tex-fmt",
   "latex-workshop.formatting.tex-fmt.path": "C:/Users/EMANDELUN/bin/tex-fmt/tex-fmt.exe",
   "latex-workshop.formatting.tex-fmt.args": [
+    "--wraplen",
+    "100",
     "--config",
     "G:/My Drive/Relatos/Novela/Novela/tex-fmt.toml"
   ]
