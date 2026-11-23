@@ -1,4 +1,10 @@
 {
   "files.trimTrailingWhitespace": true,
-  "editor.rulers": [100]
+  "editor.rulers": [100],
+  "latex-workshop.formatting.latex": "tex-fmt",
+  "latex-workshop.formatting.tex-fmt.path": "C:/Users/EMANDELUN/bin/tex-fmt/tex-fmt.exe",
+  "latex-workshop.formatting.tex-fmt.args": [
+    "--config",
+    "G:/My Drive/Relatos/Novela/Novela/tex-fmt.toml"
+  ]
 }
