@@ -2,8 +2,11 @@
   "files.trimTrailingWhitespace": true,
   "editor.rulers": [100],
   "[latex]": {
+    "files.trimFinalNewlines": true,
+    "files.insertFinalNewline": false,
     "editor.defaultFormatter": "James-Yu.latex-workshop",
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
+    "editor.renderFinalNewline": "off"
   },
   "latex-workshop.formatting.latex": "tex-fmt",
   "latex-workshop.formatting.tex-fmt.path": "C:/Users/EMANDELUN/bin/tex-fmt/tex-fmt.exe",
