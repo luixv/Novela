@@ -1,2 +1,3 @@
 # Novela
-Vetrsion final: La cinta de Moebius
+Vetrsion final: La geometría de la justicia
+Subtitulo: La cinta de Moebius
